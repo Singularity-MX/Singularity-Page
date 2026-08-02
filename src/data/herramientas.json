@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nombre": "Evaluasaurio",
+        "descripcion": "Plataforma web para la evaluación anónima de docentes y asignaturas, con administración de resultados y análisis estadístico.",
+        "categoria": "educacion",
+        "logo": "logos/herramientas/evaluasaurio.png",
+        "author": "Singularity",
+        "repositorio": "https://github.com/Singularity-MX/evaluasaurio-public",
+        "active": true
+    },
+    {
+        "id": 2,
+        "nombre": "Detectives del Estrés Vegetal",
+        "descripcion": "Herramienta didáctica para estimar el estado de salud vegetal mediante análisis cromático e índices derivados de imágenes.",
+        "categoria": "agricultura",
+        "logo": "logos/herramientas/detectives-estres-vegetal.png",
+        "author": "Singularity",
+        "repositorio": "https://github.com/Singularity-MX/detectives-del-estres-vegetal",
+        "active": true
+    }
+]

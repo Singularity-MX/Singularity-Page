@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Instituto Municipal de la Juventud",
+    "category": "gobierno",
+    "logo": "logos/aliados/imju.webp",
+    "description": "Institución municipal dedicada a impulsar el desarrollo de las juventudes a través de programas y espacios comunitarios, entre ellos, la sede de nuestros talleres de ciencia y tecnología.",
+    "website": "https://leonjoven.gob.mx/"
+  },
+   {
+    "name": "JSConf México",
+    "category": "tecnologia",
+    "logo": "logos/aliados/jsconf.webp",
+    "description": "Conferencia comunitaria de JavaScript y desarrollo web en Guadalajara, comparte con nosotros el interés por acercar la tecnología a más personas a través de charlas y networking.",
+    "website": "https://www.jsconf.mx/"
+  }
+]

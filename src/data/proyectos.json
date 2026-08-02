@@ -1,0 +1,30 @@
+[
+    {
+    "id": 1,
+    "nombre": "León Bio-Lab",
+    "descripcion": "Observatorio ambiental abierto para el monitoreo y análisis de indicadores ambientales urbanos mediante sensores IoT, imágenes satelitales e inteligencia artificial.",
+    "categoria": "Investigacion",
+    "logo": "logos/projects/deep.png",
+    "coordinador": "M.Sc. Javier Gutiérrez",
+    "web": "https://biolab.singularitymx.org/",
+    "email": "coordinacion@singularitymx.org",
+    "date": "2026-02-20",
+    "active": true,
+    "persons": 9
+},   
+{
+  "id": 2,
+  "nombre": "Deep",
+  "descripcion": "Proyecto para estudiar la relación entre el uso fragmentado del teléfono móvil y la atención mediante la recolección de métricas pasivas, check-ins diarios y pruebas cognitivas breves.",
+  "categoria": "Investigacion",
+  "logo": "logos/projects/deep.png",
+  "coordinador": "M.Sc. Cesar Delgado",
+  "web": "https://deep.cessdel.com",
+  "contacto": "",
+  "email": "contact.me@cessdel.com",
+  "date": "2026-05-01",
+  "active": true,
+  "persons": 1
+}
+
+]
