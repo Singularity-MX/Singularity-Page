@@ -7,3 +7,4 @@
 <img src="./src//documents/branding/portada.png" alt="Portada" width="100%"/>
 
 ## Índice
+<img src="./src//documents/branding/portada.png" alt="Portada" width="100%"/>
